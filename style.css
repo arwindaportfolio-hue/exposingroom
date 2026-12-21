@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+    ;
+}
+
+section{
+    background-color: rgb(218, 218, 218);
+}
+
+.logo{
+    width: 20vw;
+    height: 10vh;
+    background-color: rgb(0, 0, 0);
+    margin-left: 10vw;
+    position: absolute;
+}
+
+.box{
+    width: 8vw;
+    height: 50vh;
+    background-color: black;
+    margin-top: 10vh;
+    position: absolute;
+}
+
+.rbox{
+    width: 3vw;
+    height: 20vh;
+    background-color: black;
+    position: absolute;
+    bottom: 0vh; 
+}
+
+.rrbox{
+    width: 30vw;
+    height: 20vh;
+    background-color: black;
+    position: absolute;
+    left: 4vw;
+    bottom: 0vh;  
+}
+
+.left{
+    width: 12vw;
+    height: 20vh;
+    background-color: black;
+    position: absolute;
+    left: 45vw 
+}
+
+.lbox{
+    width: 15vw;
+    height: 17vh;
+    background-color: black;
+    position: absolute;
+    left: 58vw  
+}
+
+.llbox{
+    width: 12vw;
+    height: 17vh;
+    background-color: black;
+    position: absolute;
+    left: 74vw  
+}
+
+.lllbox{
+    width: 17vw;
+    height: 17vh;
+    background-color: black;
+    position: absolute;
+    left: 87vw  
+}
+
+.bottom{
+    width: 12vw;
+    height: 17vh;
+    background-color: black;
+    position: absolute;
+    left: 45vw;
+    bottom: 35vh;
+}
+
+.bbox{
+    width: 12vw;
+    height: 32vh;
+    background-color: black;
+    position: absolute;
+    left: 45vw;
+    bottom: 0vh;  
+}
+
+.bbbox{
+    width: 18vw;
+    height: 10vh;
+    background-color: black;
+    position: absolute;
+    left: 58vw;
+    bottom: 0vh;
+}
+
+.bbbbox{
+    width: 25vw;
+    height: 52vh;
+    background-color: black;
+    position: absolute;
+    left: 77vw;
+    bottom: 0vh;
+}
+
+.square{
+    width: 5vw;
+    height: 8vh;
+    background-color: rgb(234, 251, 0);
+    position: absolute;
+    left: 2vw;
+    bottom: 28vh;
+}
+
+.circle{
+    width: 7vw;
+    height: 10vh;
+    background-color: rgb(251, 0, 230);
+    position: absolute;
+    left: 32vw;
+    top: 5vh; 
+}
+
+.ccircle{
+    width: 7vw;
+    height: 10vh;
+    background-color: rgb(251, 0, 230);
+    position: absolute;
+    left: 12vw;
+    top: 35vh;  
+}
